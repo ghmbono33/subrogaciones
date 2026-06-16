@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "L:/PuestosPRL/asp"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "puestosPRL"
+	}
+}
